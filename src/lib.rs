@@ -46,6 +46,7 @@ impl CharExt for char {
     }
 }
 
+#[derive(Clone)]
 enum CaseMappingIter {
     Three(char, char, char),
     Two(char, char),
@@ -88,6 +89,7 @@ impl CaseMappingIter {
     }
 }
 
+#[derive(Clone)]
 pub struct ToTitlecase(CaseMappingIter);
 
 impl Iterator for ToTitlecase {
